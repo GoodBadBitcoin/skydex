@@ -1,0 +1,18 @@
+{
+ "bundles_total": 2549,
+ "detections_total": 5719,
+ "bundles_ge4": 79,
+ "bundles_in_catalog": 92,
+ "objects": 68,
+ "by_status": {
+  "known": 29,
+  "known-candidate": 13,
+  "unidentified": 23,
+  "unidentified+ITF-link": 3
+ },
+ "known_after": 23,
+ "known_before": 17,
+ "known_other": 2,
+ "links": 24,
+ "max_fit_rms": 0.069
+}
