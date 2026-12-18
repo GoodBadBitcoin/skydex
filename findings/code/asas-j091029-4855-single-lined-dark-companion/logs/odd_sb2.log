@@ -1,0 +1,18 @@
+finite fraction 0.9906589550613459 median flux 1.0 median err 0.16761237382888794
+barycentric frame median |own-model| 11.061555265265696
+already shifted to rest median |own-model| 140.0
+one-star model chi2 28684 for 37683 points
+K2: (40, 60, 80, 100, 120, 150, 180, 215)
+second-star line strength relative to first (real data): [np.float64(-0.068), np.float64(-0.069), np.float64(-0.072), np.float64(-0.07), np.float64(-0.063), np.float64(-0.056), np.float64(-0.04), np.float64(-0.029)]
+injected second star K2=60 light 0%: recovered [np.float64(-0.061), np.float64(-0.06), np.float64(-0.054)]
+injected second star K2=60 light 10%: recovered [np.float64(0.079), np.float64(0.083), np.float64(0.081)]
+injected second star K2=60 light 20%: recovered [np.float64(0.242), np.float64(0.216), np.float64(0.18)]
+injected second star K2=60 light 40%: recovered [np.float64(0.495), np.float64(0.45), np.float64(0.389)]
+injected second star K2=100 light 0%: recovered [np.float64(-0.023), np.float64(-0.026), np.float64(-0.023)]
+injected second star K2=100 light 10%: recovered [np.float64(0.109), np.float64(0.112), np.float64(0.114)]
+injected second star K2=100 light 20%: recovered [np.float64(0.216), np.float64(0.208), np.float64(0.19)]
+injected second star K2=100 light 40%: recovered [np.float64(0.645), np.float64(0.587), np.float64(0.523)]
+injected second star K2=150 light 0%: recovered [np.float64(-0.013), np.float64(-0.005), np.float64(0.007)]
+injected second star K2=150 light 10%: recovered [np.float64(0.152), np.float64(0.15), np.float64(0.142)]
+injected second star K2=150 light 20%: recovered [np.float64(0.187), np.float64(0.19), np.float64(0.185)]
+injected second star K2=150 light 40%: recovered [np.float64(0.842), np.float64(0.762), np.float64(0.684)]

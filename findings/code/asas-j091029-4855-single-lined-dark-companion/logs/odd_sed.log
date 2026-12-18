@@ -1,0 +1,13 @@
+observed  (BP-G, RP-G as flux ratios in mag; G-J, G-H, G-Ks): [0.66 0.27 1.35 1.7  1.85]
+single star: best colour 1.03 chi2 5.7, model [0.72 0.24 1.3  1.71 1.81]
+
+companion = normal dwarf of colour cB (MG, MKs from the ridge); visible star = any colour, any brightness
+ cB   MG_B  MKs_B  approx mass | best chi2  light share of B in G / Ks | colour of star A
+1.5  7.13  4.58  0.72 |   176.6     68% /   90% | 0.50  (at grid edge)
+1.7  7.65  4.85  0.66 |    61.2     42% /   80% | 0.50  (at grid edge)
+1.9  8.21  5.19  0.60 |     6.0     25% /   70% | 0.50  (at grid edge)
+2.1  8.76  5.56  0.55 |     1.1     15% /   51% | 0.72
+2.3  9.37  5.99  0.47 |     0.7      9% /   36% | 0.84
+2.5 10.02  6.49  0.38 |     1.7      5% /   23% | 0.92
+2.7 10.70  7.00  0.28 |     2.8      3% /   14% | 0.96
+2.9 11.36  7.51  0.20 |     3.6      1% /    9% | 0.99

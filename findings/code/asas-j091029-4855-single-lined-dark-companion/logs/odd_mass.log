@@ -1,0 +1,19 @@
+K 216 +- 7 km/s, gamma -25 +- 4 (wide companion -29.5), phase of descending node offset -0.019 +- 0.003, rms 23 km/s
+mass function 0.35 (0.32-0.39) Msun = hard minimum mass of unseen star
+Roche lobe vs star: luminosity gives R = 0.5-0.65 Rsun
+ M1   i   M2   a(Rsun) R_L1  vsini if R=R_L1 | MS dwarf of mass M2 would have MG about
+0.15  90  0.56   1.83   0.50     74
+0.15  75  0.61   1.86   0.50     72
+0.15  60  0.77   1.99   0.50     64
+0.20  90  0.62   1.91   0.55     82
+0.20  75  0.66   1.94   0.55     79
+0.20  60  0.83   2.07   0.55     71
+0.30  90  0.71   2.05   0.63     94
+0.30  75  0.76   2.08   0.63     91
+0.30  60  0.94   2.20   0.63     81
+0.50  90  0.87   2.27   0.75    113
+0.50  75  0.93   2.30   0.75    109
+0.50  60  1.13   2.40   0.75     97
+0.70  90  1.01   2.44   0.85    127
+0.70  75  1.07   2.47   0.85    122
+0.70  60  1.29   2.57   0.84    109

@@ -1,0 +1,79 @@
+{
+ "period_d": 0.3383382,
+ "T0_bjd_tcb": 2457849.40384523,
+ "K1_kms": 215.7,
+ "K1_err": 7.0,
+ "gamma_kms": -24.7,
+ "gamma_err": 4.0,
+ "mass_function_msun": 0.352,
+ "mass_function_16_84": [
+  0.319,
+  0.389
+ ],
+ "n_rv_valid": 42,
+ "n_rv_all": 43,
+ "second_line_strength_real_range": [
+  -0.072,
+  -0.029
+ ],
+ "second_line_strength_injected_10pct_range": [
+  0.079,
+  0.152
+ ],
+ "lc_chi2_dark": 132.1,
+ "lc_chi2_red_dwarf_allowed": 2229.7,
+ "lc_chi2_red_dwarf_any": 176.3,
+ "lc_points": 96,
+ "dark_model_ranges": {
+  "M1_msun": [
+   0.11,
+   0.53
+  ],
+  "M2_msun": [
+   0.56,
+   1.07
+  ],
+  "R1_rsun": [
+   0.44,
+   0.77
+  ],
+  "incl_deg": [
+   65.0,
+   90.0
+  ],
+  "roche_fill": [
+   0.9,
+   1.0
+  ]
+ },
+ "tess_minus_gaia_phase": {
+  "2019": -0.011,
+  "2021": -0.022,
+  "2023": -0.027,
+  "2025": -0.028
+ },
+ "star": {
+  "gaia_dr4": "5326021891021427840",
+  "ra": 137.61935,
+  "dec": -48.92356,
+  "G": 12.339,
+  "bp_rp": 0.948,
+  "parallax_mas": 7.4918,
+  "parallax_err": 0.0052,
+  "MG": 6.71,
+  "ms_offset_mag": 1.32
+ },
+ "wide_companion": {
+  "gaia_dr4": "5326018901724190592",
+  "sep_arcsec": 88.1,
+  "sep_au": 11800.0,
+  "rv_kms": -29.5,
+  "rv_err": 0.9,
+  "G": 13.61,
+  "bp_rp": 1.81
+ },
+ "xray": {
+  "erass3_flux_cgs": 1.145e-13,
+  "Lx_erg_s": 2.44e+29
+ }
+}

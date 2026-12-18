@@ -1,0 +1,38 @@
+RED DWARF, wider grid. best overall:
+ 176.3 T1 7000 fill 1.00 Q 10.0 i 60  M1 0.07 M2 0.66 R1 0.38 | R2 0.65 T2 4132
+ 179.9 T1 7000 fill 1.00 Q 8.0 i 60  M1 0.09 M2 0.69 R1 0.41 | R2 0.68 T2 4253
+ 182.1 T1 6500 fill 0.85 Q 10.0 i 65  M1 0.06 M2 0.57 R1 0.35 | R2 0.57 T2 3848
+ 186.8 T1 7000 fill 0.85 Q 10.0 i 65  M1 0.06 M2 0.57 R1 0.35 | R2 0.57 T2 3848
+ 189.3 T1 7000 fill 0.95 Q 10.0 i 60  M1 0.07 M2 0.66 R1 0.38 | R2 0.65 T2 4132
+allowed by colours (M2<=0.62) and a physically possible stripped star (M1>=0.13): 140
+2229.7 T1 5200 fill 0.70 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.43 | R2 0.59 T2 3893
+2340.2 T1 5200 fill 0.85 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.48 | R2 0.59 T2 3893
+2346.8 T1 5200 fill 1.00 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.49 | R2 0.59 T2 3893
+2423.2 T1 5200 fill 0.95 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.49 | R2 0.59 T2 3893
+3080.4 T1 5600 fill 0.70 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.43 | R2 0.59 T2 3893
+3184.1 T1 5600 fill 1.00 Q 4.0 i 77  M1 0.15 M2 0.60 R1 0.49 | R2 0.59 T2 3893
+
+by inclination, best red-dwarf chi2 (any masses):
+ i=60:  176.3 T1 7000 fill 1.00 Q 10.0 i 60  M1 0.07 M2 0.66 R1 0.38 | R2 0.65 T2 4132
+ i=65:  182.1 T1 6500 fill 0.85 Q 10.0 i 65  M1 0.06 M2 0.57 R1 0.35 | R2 0.57 T2 3848
+ i=68:  237.2 T1 5200 fill 1.00 Q 10.0 i 68  M1 0.05 M2 0.54 R1 0.35 | R2 0.53 T2 3772
+ i=71:  411.4 T1 5200 fill 1.00 Q 10.0 i 71  M1 0.05 M2 0.51 R1 0.35 | R2 0.51 T2 3711
+ i=74:  649.8 T1 5200 fill 1.00 Q 2.5 i 74  M1 0.31 M2 0.78 R1 0.64 | R2 0.77 T2 4697
+ i=77:  945.6 T1 5200 fill 0.70 Q 2.0 i 77  M1 0.43 M2 0.86 R1 0.61 | R2 0.84 T2 4800
+ i=80: 1461.8 T1 5200 fill 0.70 Q 2.0 i 80  M1 0.42 M2 0.83 R1 0.61 | R2 0.82 T2 4800
+ i=85: 2204.4 T1 5200 fill 0.70 Q 2.0 i 85  M1 0.40 M2 0.80 R1 0.60 | R2 0.79 T2 4800
+ i=90: 2536.3 T1 5200 fill 0.70 Q 2.0 i 90  M1 0.40 M2 0.79 R1 0.60 | R2 0.78 T2 4774
+
+DARK: best chi2 132.1. Models within +9 of the best: 211 of 1344
+  M1: 0.10 to 0.79
+  M2: 0.51 to 1.18
+  R1: 0.41 to 0.88
+  inclination: 65.00 to 90.00
+  fill: 0.80 to 1.00
+  MG_pred: 5.41 to 7.55
+ ...and with predicted brightness within 0.35 mag of observed: 99 models
+  M1: 0.11 to 0.53
+  M2: 0.56 to 1.07
+  R1: 0.44 to 0.77
+  inclination: 65.00 to 90.00
+  fill: 0.90 to 1.00

@@ -1,0 +1,6 @@
+[5326021891021427840] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []
+[ASAS J091029-4855.5] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []
+[TIC 355664290] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []
+[UCAC4 206-028129] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []
+[J091028.67-485525] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []
+[2MASS J09102873-4855264] arXiv:0 | OpenAlex:0 [] | Zenodo:0 []

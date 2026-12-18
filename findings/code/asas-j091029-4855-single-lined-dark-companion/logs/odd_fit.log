@@ -1,0 +1,68 @@
+photometric orbital period 0.3383380 d (8.120 h), n=96, residual rms 0.0495 mag
+phase  G     BP-RP  (phase 0 = deepest minimum)
+0.00 12.564 1.011
+0.05 12.510 0.990
+0.10 12.390 0.960
+0.15 12.290 0.946
+0.20 12.254 0.947
+0.25 12.259 0.946
+0.30 12.265 0.936
+0.35 12.278 0.927
+0.40 12.325 0.934
+0.45 12.396 0.951
+0.50 12.438 0.959
+0.55 12.408 0.951
+0.60 12.326 0.940
+0.65 12.248 0.938
+0.70 12.209 0.938
+0.75 12.202 0.932
+0.80 12.218 0.923
+0.85 12.275 0.931
+0.90 12.385 0.963
+0.95 12.508 0.999
+
+RV n 43 
+phase   RV    err  vbroad  S/N valid sb2 emis
+0.025   -75.8  13.7  116.9   6.1 True False False
+0.051  -111.1   5.2    nan   5.4 True False False
+0.054  -119.4   3.8  281.7   6.0 True False False
+0.069  -156.9   4.7    nan   5.0 True False False
+0.115  -131.2   4.5  171.9   5.4 True False False
+0.154  -214.4   5.4  104.6   5.3 True False False
+0.154  -180.1   6.6  139.7   7.0 True False False
+0.199  -212.1   4.1  154.6   5.2 True False False
+0.240  -278.8   3.2  155.8   8.4 True False False
+0.244  -264.9   4.9    nan   5.4 True False False
+0.261  -196.7   7.1  188.4   6.4 True False False
+0.269  -284.9  11.4  143.3   4.4 True False False
+0.279  -236.1   6.1   48.6   7.7 True False False
+0.317  -249.3   4.5  126.0   8.0 True False False
+0.333   356.5   4.9  610.2   2.7 False False False
+0.348  -178.6   4.2   13.1   5.3 True False False
+0.350  -189.5   4.6   98.0   7.2 True False False
+0.372  -165.7   4.1  116.9   7.0 True False False
+0.397  -109.8   4.7  144.7   6.0 True False False
+0.415  -117.5  43.9  131.7   5.4 True False False
+0.421  -142.1   5.0    0.4   7.3 True False False
+0.459   -46.9   5.8    nan   6.9 True False False
+0.470   -24.6  11.4  114.9   6.9 True False False
+0.487    -1.6   3.9    9.9   6.7 True False False
+0.505   -24.6   6.3    nan   4.8 True False False
+0.512    20.8   2.5  224.5   7.4 True False False
+0.521    22.7   5.4 1046.6   3.6 True False False
+0.568   114.1   4.8    nan   5.9 True False False
+0.584   127.3  12.7    nan   3.8 True False False
+0.617   122.7   4.7    nan   7.3 True False False
+0.621   149.8   4.8   84.6   7.4 True False False
+0.642   171.3   4.4  113.4   7.7 True False False
+0.663   172.0   5.7    nan   5.5 True False False
+0.672   204.4   4.2  107.7   7.8 True False False
+0.747   138.9   5.6  110.7   6.4 True False False
+0.796   152.2   4.2    nan   5.3 True False False
+0.803   167.7   4.9  130.6   6.0 True False False
+0.832   133.1   2.8  128.7   7.9 True False False
+0.835   137.5   3.9  688.4   6.8 True False False
+0.853   142.5   3.3   88.1   8.1 True False False
+0.890    81.5   9.3  163.7   7.1 True False False
+0.983   -18.9   8.6  104.8   5.1 True False False
+0.996   -40.4   4.5    4.4   5.2 True False False
