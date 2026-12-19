@@ -1,0 +1,86 @@
+[
+ {
+  "bundles": [
+   "-4163298756",
+   "-4161142666"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 81.56618236199262,
+  "n_gaia_ccd": 50
+ },
+ {
+  "bundles": [
+   "-4160833562",
+   "-4158277800"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 133.41573667852518,
+  "n_gaia_ccd": 120
+ },
+ {
+  "bundles": [
+   "-4160755723",
+   "-4157390683"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 80.46248596933687,
+  "n_gaia_ccd": 76
+ },
+ {
+  "bundles": [
+   "-4160252528",
+   "-4158942881"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 231.9083958574923,
+  "n_gaia_ccd": 181
+ },
+ {
+  "bundles": [
+   "-4160102809",
+   "-4159353812"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 72.41114557086114,
+  "n_gaia_ccd": 48
+ },
+ {
+  "bundles": [
+   "-4159412197"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 64.16653859832175,
+  "n_gaia_ccd": 61
+ },
+ {
+  "bundles": [
+   "-4159179792",
+   "-4158481698"
+  ],
+  "kept": [],
+  "rejected": [],
+  "gaia_chi2_alone": 64.17798749769678,
+  "n_gaia_ccd": 49
+ },
+ {
+  "bundles": [
+   "-4159022555",
+   "-4156977495"
+  ],
+  "kept": [],
+  "rejected": [
+   {
+    "trk": "P10AEMs",
+    "why": "rms 1.64, Gaia chi2 46.6"
+   }
+  ],
+  "gaia_chi2_alone": 41.712322657538685,
+  "n_gaia_ccd": 41
+ }
+]

@@ -28,3 +28,29 @@ Epochs are TCB days since J2010.0; UTC is taken as TCB minus 89.4 s for these da
 ## Known limits
 
 Two-body orbits only. No formal uncertainties. Identifications depend on the state of the JPL and IMCCE catalogues on 2026-12-13.
+
+## Update 2026-12-18: precise refit and multi-year linkages
+
+Result files: `linkages.json` (eight objects: barycentric ICRF state at `t0` in au and au/day, covariance, heliocentric
+elements, kept tracklets with per-observation residuals in mas), `itf_tracklets_multiyear.txt` (the 117 MPC lines),
+`pfit.json` (Gaia-only precise fits of all objects), `psearch.jsonl` and `psearch2.jsonl` (raw candidates of the two
+search passes), `psearch_ctl_*.jsonl` and `psearch_ctl_*_joint.json` (shifted-sky control; `p`/`m` in the file names
+stand for the `+`/`-` signs the scripts write).
+
+Extra inputs:
+- `sso_obs_type5.csv`: Gaia archive, the `gaiadr4.sso_observation` rows of all `type = 5` sources (9.6 MB, not stored).
+  `gaia_precise_linked.csv` holds the rows of the eight linked objects with the same columns.
+- `itf.txt.gz` and `ObsCodes.html` from the MPC (2026-12-18); the observatory lines saved as `obscodes.txt`.
+- JPL Horizons vectors of the Sun and the planet barycentres, fetched and cached by `nb.py` on first use (`ephem_cache.npz`).
+
+Run order (plain `python`, from this folder):
+1. `nbtest.py`, `ctltest.py`: propagator against JPL; Gaia-only fit of 2025 WQ43 against JPL's orbit.
+2. `pfit.py` -> `pfit.json`
+3. `psearch.py itf.txt.gz 2` -> `psearch.jsonl`; with two more arguments (RA and Dec shift in degrees) it writes a control file.
+4. `jointfit.py` -> `jointfit.json`; given a control file it applies the same shift.
+5. Second pass: the joint orbits as input (`PS_IN`), output `psearch2.jsonl` (`PS_OUT`), then the joint fit again.
+6. `linkage_tables.py` -> the two tables of the finding page, the tracklet line file, and the list of links that meet
+   the MPC's night-count criteria.
+
+Limits: no perturbations by large asteroids, Earth and Moon as one body (about 0.2 arcsec over eight years against JPL);
+ground observations weighted with an assumed 0.5 arcsec; objects with Gaia arcs under two days were not searched.
