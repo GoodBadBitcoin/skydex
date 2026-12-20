@@ -160,7 +160,7 @@ known_check:
     - "2026-12-18: MPC isolated tracklet file of that day (all 33 linked tracklets still listed as isolated)"
     - "2026-12-19: Skydex main at 3d76ab8 (text search for the 28 newly linked tracklet IDs: no mention)"
   result: "42 of 68 objects have a known counterpart or candidate counterpart; 26 have none in JPL within 1 deg. Update 2026-12-18: none of the eight joint orbits matches a designated object in JPL's catalogue; the only near matches in a, e, i (508800 and 2016 FQ178, for -4160833562) differ by more than 140 deg in argument of perihelion. MPChecker was not queried. Seven JPL lookups failed on first try and were repeated; one bundle (129782 candidate) never got a JPL answer."
-reported_to: "not yet"
+reported_to: "MPC identifications service, 2026-12-19: one link submitted (-4159412197: TXACDAE, OGS4899, UABFEC4, ZJ9DEE5, C6ZD0C2), receipt acknowledged, no submission number returned; still pending on 2026-12-20 (the five tracklets remain in the isolated tracklet file). The other seven links are not submitted because they do not meet the MPC night-count criteria."
 ---
 
 ## Evidence
@@ -354,7 +354,7 @@ Positions, times and magnitudes are Gaia's published values, unmodified; see `ga
 ## Confidence
 
 Judgment calls, not computed probabilities. The 29 identifications within 10 arcsec are secure (chance expectation about 2 in the full 2,549-bundle sample).
-The eight multi-year links are strong: 3 to 6 ground nights each in two to four apparitions on one orbit that also fits Gaia at the few-mas level, with a control that produces no tight false tracklet. The weakest is -4160833562 (three ground nights, one tracklet at 0.83 arcsec). None is confirmed by the MPC: by its published night-count criteria only -4159412197 qualifies for automatic acceptance from the ground tracklets alone, because the other seven have at most two ground nights in any one apparition, and Gaia's astrometry of these objects is not in the MPC database.
+The eight multi-year links are strong: 3 to 6 ground nights each in two to four apparitions on one orbit that also fits Gaia at the few-mas level, with a control that produces no tight false tracklet. The weakest is -4160833562 (three ground nights, one tracklet at 0.83 arcsec). None is confirmed by the MPC (the one qualifying link was submitted on 2026-12-19 and is pending): by its published night-count criteria only -4159412197 qualifies for automatic acceptance from the ground tracklets alone, because the other seven have at most two ground nights in any one apparition, and Gaia's astrometry of these objects is not in the MPC database.
 "Unidentified" means no counterpart was found in the sources listed, not that none exists: a catalogued object with a poor orbit could lie more than 1 degree away.
 
 ## Left out
@@ -379,3 +379,4 @@ Files are under `findings/code/gaia-dr4-unmatched-sso-identified/`; `README.md` 
 ## Corrections
 
 - 2026-12-18: Extended, nothing withdrawn. Refit with Gaia per-CCD astrometry and an n-body model; search of the whole isolated tracklet file over 2010 to 2026. The three ground links of 2026-12-13 are confirmed and now span 4 to 10 years; five more objects are linked (8 objects, 33 tracklets). Title, claim, summary rows, identifiers, orbit list, credit and known-object check updated; five rows moved from the unidentified table to the new linkage table; "still unidentified" goes from 23 to 18. The two-body elements of the first-search table are kept as published.
+- 2026-12-20: `reported_to` updated. The link for -4159412197 was submitted to the MPC identifications service on 2026-12-19 and acknowledged; in the isolated tracklet file of 2026-12-20 its five tracklets are still listed, so the outcome is open. No other change.
